@@ -86,20 +86,21 @@ SkyDefender will:
 You normally need to apply the configuration only:
 
 - during first setup;
+- after updating to a version whose release notes ask for it, such as v1.0.2;
 - after changing the DCS profile;
 - when SkyDefender reports that setup or repair is needed.
 
-You do not need to apply it before every flight.
+You do not need to apply it before every flight. If DCS World is running when you apply it, restart DCS World afterwards.
 
 ### Understand F-14 binding status
 
-SkyDefender v1.0.0 no longer replaces the F-14 aircraft `default.lua` files.
+Since v1.0.0, SkyDefender no longer replaces the F-14 aircraft `default.lua` files.
 
 | Status | Meaning | What to do |
 | --- | --- | --- |
 | F-14 bindings active | Current SkyDefender controls are installed | No action needed |
 | Legacy F-14 bindings active | Controls from an older SkyDefender installation are still working | No action needed |
-| F-14 bindings need setup or repair | Required controls are missing | Select **APPLY DCS CONFIG** |
+| F-14 bindings need setup or repair | Required controls are missing or outdated | Select **APPLY DCS CONFIG** |
 | F-14 bindings not configured | A required folder or initial setup is missing | Select the DCS World installation, then apply the configuration |
 | F-14 bindings not required | No assigned panel needs the F-14 controls | No action needed |
 
@@ -170,7 +171,7 @@ Only update firmware when a SkyDefender release note or support instruction iden
 
 Do not disconnect the panel while flashing. After a successful update, Windows may assign a new COM number. If that happens, select the new COM number on the existing assignment row and confirm the successful status before flying.
 
-No panel firmware update is required for SkyDefender v1.0.0.
+Existing panels keep working in SkyDefender v1.0.2 without a firmware update.
 
 ## 8. System Log and support
 
