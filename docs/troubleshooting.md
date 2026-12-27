@@ -103,6 +103,18 @@ Saved Games\DCS\Logs\SDSsocket.log
 
 Use your actual DCS profile name and Saved Games location.
 
+## A panel stays dark after a SkyDefender update
+
+SkyDefender updates itself, but the DCS export files change only when you apply the configuration.
+
+1. Select **APPLY DCS CONFIG**.
+2. Restart DCS World.
+3. Start a mission in the matching aircraft and test the panel again.
+
+## The panel type is empty after returning to an older version
+
+SkyDefender v1.0.2 updates the saved assignment of some F-14 panels. An older version may not recognize it. Select the panel type again on the existing row, then select **APPLY DCS CONFIG**.
+
 ## WinWing overwrites Export.lua
 
 WinWing software may rewrite `Export.lua` after SkyDefender configuration. In WinWing, enable:

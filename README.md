@@ -15,9 +15,13 @@ SkyDefender Simulations connects SkyDefender cockpit panels to DCS World on Wind
 ## Supported panels
 
 - F-14 ARC-159, ARC-182, TACAN, and radio combination panels
-- F-14 left console, right vertical, and main panel sections
+- F-14 left console (front and rear) and right console (front and rear) panels
+- F-14 left vertical and right vertical panels
+- F-14 main panel middle and ACM Standalone panels
 - Mi-24 Weapon panel
 - SkyDefender Digital Kneeboard panel through its separate [DCS display setup guide](Digital-Kneeboard-Setup.md)
+
+F-14 panels work in the F-14A, F-14B, and F-14B(U). The F-14B(U) has no RIO TACAN panel.
 
 ## Install or update
 
@@ -45,16 +49,15 @@ Select the DCS profile folder itself—not its `Scripts` folder. SkyDefender fin
 
 For detailed instructions, see the [user manual](docs/user-manual.md).
 
-## What is new in v1.0.0
+## What is new in v1.0.2
 
-- Clearer DCS profile selection with automatic folder creation and visible status.
-- More update-resistant F-14 panel controls with optional automatic repair.
-- Non-F-14 panels no longer require the DCS World installation folder.
-- Optional **AUTO START WITH DCS WORLD** and **START IN TRAY** settings.
-- More reliable loading of saved settings and panel assignments.
-- A system tray icon for reopening or fully exiting the application.
+- Support for the F-14 ACM Standalone panel.
+- Support for the two LCD displays of the F-14 Left Vertical Panel and the ARA-63 channel and compass LAT displays of the F-14 Right Console Front, on panels that have them.
+- The F-14 Right Console Front, Right Console Rear, and ARC-159 + TACAN panels restore their lights and displays after they are reconnected or SkyDefender is restarted.
+- The ARC-182 and ARC Radio Combo panels work correctly in the F-14B(U).
+- The DCS configuration check detects outdated SkyDefender controls.
 
-All new startup and repair settings are optional and disabled by default. No panel firmware update is required for v1.0.0.
+**After updating to v1.0.2, select APPLY DCS CONFIG once, then restart DCS World.** Existing panels keep working without a firmware update.
 
 ## Getting help
 
